@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "anagramme"
 version = "0.1.0"
 authors = [
-  { name="User", email="user@example.com" },
+  { name="Antoki" },
 ]
 description = "A package to compute and generate anagrams."
 readme = "README.md"
@@ -18,4 +18,4 @@ classifiers = [
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/user/anagramme"
+"Homepage" = "https://github.com/Antoki/anagramme"
